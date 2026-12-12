@@ -1,19 +1,26 @@
-<a href="studio/README.md"><img src="assets/kinetic.svg" width="100%" alt="Barış · 3D animation and Blender tools. An orange light travels through a polished metal knot. Open the making of the shot." /></a>
+<a href="https://github.com/barismsi/yapilacaklar-listesi"><img src="assets/dotnet.svg" width="100%" alt="Barış · C# and .NET · Code from my task list app" /></a>
 
-I’m **Barış**, a 3D animator. I write Python add-ons for the shots I want to make in Blender, and I’m learning C# through small .NET projects.
+I’m **Barış**. I’m learning **C# and .NET** by building console applications. My current focus is how classes model data, how collections store it, and how to handle invalid input.
 
-### 01 &nbsp; [Color Reveal](https://github.com/barismsi/barismsi-color-reveal)
+## [Yapılacaklar Listesi](https://github.com/barismsi/yapilacaklar-listesi) &nbsp; · &nbsp; C# / .NET 10
 
-The sculpture above has 196 metal fins and one moving color volume. Watch the front and back loops closely. They turn orange at different times, even where they overlap in the frame.
+My first C# application is a task list with a Turkish console interface. Add a task, see the numbered list, then mark an item complete.
 
-[Behind the shot](studio/README.md) &nbsp; / &nbsp; [Get the Blender add-on](https://github.com/barismsi/barismsi-color-reveal#installation) &nbsp; / &nbsp; [Türkçe](https://github.com/barismsi/barismsi-color-reveal/blob/main/README.tr.md)
+Each task is a `Gorev` object in a `List<Gorev>`. The menu counts from one, so choosing task 2 updates the object at index 1. An invalid number returns you to the menu.
 
-<a href="https://github.com/barismsi/MineShader-Enhancer"><img src="assets/materials.svg" width="49%" alt="02 · MineShader — Blender material controls" /></a> <a href="https://github.com/barismsi/yapilacaklar-listesi"><img src="assets/tasks.svg" width="49%" alt="03 · Task List — C# console project" /></a>
+**[Read the code](https://github.com/barismsi/yapilacaklar-listesi/blob/main/Program.cs)** &nbsp; / &nbsp; [Run locally](https://github.com/barismsi/yapilacaklar-listesi/blob/main/README.en.md#run-locally) &nbsp; / &nbsp; [Türkçe](https://github.com/barismsi/yapilacaklar-listesi#çalıştırma)
 
-**02 &nbsp; [MineShader](https://github.com/barismsi/MineShader-Enhancer)** &nbsp; / &nbsp; Tune light scattering across Minecraft materials in Blender. The orange blocks above use the add-on.
+<details>
+<summary>Other work · Python, Blender and 3D animation</summary>
 
-**03 &nbsp; [Task List](https://github.com/barismsi/yapilacaklar-listesi)** &nbsp; / &nbsp; My first C# app. A Turkish console menu for adding, listing and completing tasks.
+I also build Python add-ons for my animation work in Blender.
+
+- [Color Reveal](https://github.com/barismsi/barismsi-color-reveal) keeps selected objects and regions in color within a grayscale scene.
+- [MineShader Enhancer](https://github.com/barismsi/MineShader-Enhancer) controls subsurface scattering across multiple materials.
+- [Behind the shot](studio/README.md) shows the animated Color Reveal study and five stages of the effect.
+
+</details>
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/barismsi) &nbsp; / &nbsp; [Instagram](https://www.instagram.com/barismsi) &nbsp; / &nbsp; [Repositories](https://github.com/barismsi?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/barismsi) &nbsp; / &nbsp; [All repositories](https://github.com/barismsi?tab=repositories) &nbsp; / &nbsp; [Instagram](https://www.instagram.com/barismsi)

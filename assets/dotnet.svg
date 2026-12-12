@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="510" viewBox="0 0 1440 510" role="img" aria-label="Barış, C# and .NET. An excerpt from Program.cs.">
+<title>Barış · C# / .NET</title>
+<defs>
+  <radialGradient id="halo" cx="75%" cy="52%" r="55%"><stop stop-color="#243a2c"/><stop offset="1" stop-color="#0b100f"/></radialGradient>
+  <linearGradient id="accent" x2="1" y2=".5"><stop stop-color="#e0ff94"/><stop offset="1" stop-color="#a9ed57"/></linearGradient>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.8" fill="#c1f696" opacity=".2"/></pattern>
+  <pattern id="lines" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><path d="M1 0V16" stroke="#aee66d" stroke-width="3"/></pattern>
+  <style>
+    text{fill:#f4f6f2;font-family:Arial,Helvetica,sans-serif}
+    .mono{font-family:Consolas,'Liberation Mono',monospace}
+    .lime{fill:#c6fa77}.grey{fill:#92a397}.blue{fill:#94cdff}.gold{fill:#ffce87}.purple{fill:#cab4ff}
+  </style>
+</defs>
+<rect width="1440" height="510" rx="18" fill="url(#halo)"/>
+<rect x="562" width="878" height="510" fill="url(#dots)"/>
+<g transform="translate(66 66)">
+ <path fill="#c6fa77" d="M0 36L17 0H30L13 36ZM20 36L37 0H50L41 19H54L46 36Z"/>
+ <text x="77" y="29" font-weight="bold" font-size="28" letter-spacing="3">BARISMSI</text>
+</g>
+<text x="57" y="253" font-size="143" font-weight="bold" letter-spacing="-8">Barış</text>
+<text x="61" y="389" font-size="104" font-weight="bold" letter-spacing="-5" style="fill:url(#accent)">C# <tspan fill="#607461" font-weight="400">/</tspan> .NET</text>
+<rect x="69" y="438" width="85" height="14" fill="url(#lines)"/>
+<text x="180" y="453" font-size="23" class="mono grey" letter-spacing="2.6">SOFTWARE DEVELOPMENT</text>
+<g transform="translate(621 65)">
+ <rect x="8" y="12" width="754" height="380" rx="20" fill="#030907" opacity=".5"/>
+ <rect width="754" height="380" rx="20" fill="#101615" stroke="#435349" stroke-width="2"/>
+ <path d="M1 76H753" stroke="#303d36" stroke-width="2"/>
+ <path d="M30 76H269" stroke="#c6fa77" stroke-width="4"/>
+ <text x="36" y="49" class="mono lime" font-size="29" font-weight="bold">C#</text>
+ <text x="95" y="49" class="mono" font-size="26">Program.cs</text>
+ <g fill="#74877b"><circle cy="39" cx="665" r="4"/><circle cy="39" cx="683" r="4"/><circle cy="39" cx="701" r="4"/></g>
+ <path d="M78 104V288" stroke="#26352e" stroke-width="2"/>
+ <rect x="88" y="201" width="638" height="45" fill="#1c2d21" rx="4"/>
+ <g font-size="26" class="mono">
+   <text x="31" y="135" class="mono grey">1</text>
+   <text x="31" y="183" class="mono grey">2</text>
+   <text x="31" y="232" class="mono lime">3</text>
+   <text x="31" y="280" class="mono grey">4</text>
+   <text x="111" y="135" class="mono"><tspan class="purple">public </tspan><tspan class="gold">Gorev</tspan>(<tspan class="blue">string</tspan> a)</text>
+   <text x="111" y="183" class="mono grey">{</text>
+   <text x="161" y="232" class="mono"><tspan class="blue">Ad</tspan> = a;   <tspan dx="18" class="blue">Tamam</tspan> = <tspan class="purple">false</tspan>;</text>
+   <text x="111" y="280" class="mono grey">}</text>
+ </g>
+ <path d="M1 310H753" stroke="#303d36" stroke-width="2"/>
+ <path d="M36 337l10 10 -10 10m16 -1h13" stroke="#c6fa77" stroke-width="3.5" fill="none"/>
+ <text x="91" y="355" class="mono" font-size="26">dotnet run</text>
+ <text x="716" y="354" class="mono grey" font-size="23" text-anchor="end">.NET 10</text>
+</g>
+</svg>
