@@ -1,79 +1,27 @@
-<div align="center">
+<img src="assets/studio.svg" width="100%" alt="Barış · 3D animation, Blender tools and C#" />
 
-![Barış pixel terminal profile boot sequence](assets/terminal-hero.gif)
+I’m **Barış**, a 3D animator who writes Python tools for Blender. My favorite projects start with a shot I want to make. How do I keep one character in color as the camera moves? How do I adjust a room full of materials at once?
 
-### `C# learner` · `Python builder` · `Blender creator`
+I’m also learning **C#** by building small console apps.
 
-[`> ABOUT`](#about-me) &nbsp; [`> CURRENT FOCUS`](#current-focus) &nbsp; [`> PROJECTS`](#featured-projects) &nbsp; [`> CONNECT`](#connect)
+## Selected work
 
-</div>
+<a href="https://github.com/barismsi/barismsi-color-reveal"><img src="assets/color-reveal.jpg" width="100%" alt="Color Reveal in Blender. Only the orange robot and the floor inside its 3D volume retain their color." /></a>
 
-<br>
+### [Color Reveal](https://github.com/barismsi/barismsi-color-reveal) &nbsp; · &nbsp; Blender
 
-## About me
+The orange robot sits inside a 3D box. Move the camera and the color stays in the same part of the scene. For a moving character, I can attach the effect to the character instead.
 
-```console
-barismsi@github:~$ whoami
-Barış — a curious developer in progress.
+[See the original render](https://github.com/barismsi/barismsi-color-reveal#comparison) &nbsp; · &nbsp; [Türkçe kurulum](https://github.com/barismsi/barismsi-color-reveal/blob/main/README.tr.md)
 
-barismsi@github:~$ mission
-Understand the logic. Build the idea. Refine the experience.
-```
+### [MineShader Enhancer](https://github.com/barismsi/MineShader-Enhancer) &nbsp; · &nbsp; Python
 
-I'm currently learning **C# from the ground up**. I also use **Python** to create practical tools for **Blender**, combining code with my background in animation and visual production.
+I built a shared set of subsurface scattering controls for Minecraft materials in Blender. One slider updates every matching shader in the file.
 
-<br>
+### [Yapılacaklar Listesi](https://github.com/barismsi/yapilacaklar-listesi) &nbsp; · &nbsp; C# / .NET 10
 
-## Current focus
+My first C# project. A Turkish task list taught me how to store objects, update their state and handle invalid input without breaking the menu loop.
 
-![Animated terminal showing the current C#, Python and Blender focus](assets/focus-console.gif)
+---
 
-**Current focus:** C# fundamentals · Python tools · Blender workflows.
-
-```csharp
-Console.WriteLine("Hello, I’m Barış!");
-Console.WriteLine("Learning C#, one small project at a time.");
-```
-
-<details>
-<summary><code>$ show learning_route</code></summary>
-
-| Active now | Loading next |
-| :--- | :--- |
-| Variables and data types | Conditions and loops |
-| Small C# exercises | Methods and problem solving |
-| Reading each line with intent | Object-oriented programming |
-
-</details>
-
-<br>
-
-## Featured projects
-
-<p align="center">
-  <a href="https://github.com/barismsi/MineShader-Enhancer"><img src="assets/project-mineshader.gif" width="600" alt="Open the animated MineShader Enhancer project card" /></a>
-  <br><br>
-  <a href="https://github.com/barismsi/barismsi-color-reveal"><img src="assets/project-color-reveal.gif" width="600" alt="Open the animated Color Reveal project card" /></a>
-</p>
-
-**[MineShader Enhancer](https://github.com/barismsi/MineShader-Enhancer)** — Blender material workflow tools.
-
-**[Color Reveal](https://github.com/barismsi/barismsi-color-reveal)** — Selective color and grayscale effects for Blender.
-
-The repository pages are still being documented.
-
-<br>
-
-## Connect
-
-![Animated terminal connection prompt](assets/connect-console.gif)
-
-<div align="center">
-
-[`LINKEDIN`](https://www.linkedin.com/in/barismsi) &nbsp; · &nbsp; [`INSTAGRAM`](https://www.instagram.com/barismsi) &nbsp; · &nbsp; [`ALL REPOSITORIES`](https://github.com/barismsi?tab=repositories)
-
-<br>
-
-<code>STATUS: LEARNING / BUILDING / STILL CURIOUS</code>
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/barismsi) &nbsp; · &nbsp; [Instagram](https://www.instagram.com/barismsi) &nbsp; · &nbsp; [All repositories](https://github.com/barismsi?tab=repositories)
