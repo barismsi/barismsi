@@ -1,27 +1,19 @@
-<img src="assets/studio.svg" width="100%" alt="Barış · 3D animation, Blender tools and C#" />
+<a href="studio/README.md"><img src="assets/kinetic.svg" width="100%" alt="Barış · 3D animation and Blender tools. An orange light travels through a polished metal knot. Open the making of the shot." /></a>
 
-I’m **Barış**, a 3D animator who writes Python tools for Blender. My favorite projects start with a shot I want to make. How do I keep one character in color as the camera moves? How do I adjust a room full of materials at once?
+I’m **Barış**, a 3D animator. I write Python add-ons for the shots I want to make in Blender, and I’m learning C# through small .NET projects.
 
-I’m also learning **C#** by building small console apps.
+### 01 &nbsp; [Color Reveal](https://github.com/barismsi/barismsi-color-reveal)
 
-## Selected work
+The sculpture above has 196 metal fins and one moving color volume. Watch the front and back loops closely. They turn orange at different times, even where they overlap in the frame.
 
-<a href="https://github.com/barismsi/barismsi-color-reveal"><img src="assets/color-reveal.jpg" width="100%" alt="Color Reveal in Blender. Only the orange robot and the floor inside its 3D volume retain their color." /></a>
+[Behind the shot](studio/README.md) &nbsp; / &nbsp; [Get the Blender add-on](https://github.com/barismsi/barismsi-color-reveal#installation) &nbsp; / &nbsp; [Türkçe](https://github.com/barismsi/barismsi-color-reveal/blob/main/README.tr.md)
 
-### [Color Reveal](https://github.com/barismsi/barismsi-color-reveal) &nbsp; · &nbsp; Blender
+<a href="https://github.com/barismsi/MineShader-Enhancer"><img src="assets/materials.svg" width="49%" alt="02 · MineShader — Blender material controls" /></a> <a href="https://github.com/barismsi/yapilacaklar-listesi"><img src="assets/tasks.svg" width="49%" alt="03 · Task List — C# console project" /></a>
 
-The orange robot sits inside a 3D box. Move the camera and the color stays in the same part of the scene. For a moving character, I can attach the effect to the character instead.
+**02 &nbsp; [MineShader](https://github.com/barismsi/MineShader-Enhancer)** &nbsp; / &nbsp; Tune light scattering across Minecraft materials in Blender. The orange blocks above use the add-on.
 
-[See the original render](https://github.com/barismsi/barismsi-color-reveal#comparison) &nbsp; · &nbsp; [Türkçe kurulum](https://github.com/barismsi/barismsi-color-reveal/blob/main/README.tr.md)
-
-### [MineShader Enhancer](https://github.com/barismsi/MineShader-Enhancer) &nbsp; · &nbsp; Python
-
-I built a shared set of subsurface scattering controls for Minecraft materials in Blender. One slider updates every matching shader in the file.
-
-### [Yapılacaklar Listesi](https://github.com/barismsi/yapilacaklar-listesi) &nbsp; · &nbsp; C# / .NET 10
-
-My first C# project. A Turkish task list taught me how to store objects, update their state and handle invalid input without breaking the menu loop.
+**03 &nbsp; [Task List](https://github.com/barismsi/yapilacaklar-listesi)** &nbsp; / &nbsp; My first C# app. A Turkish console menu for adding, listing and completing tasks.
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/barismsi) &nbsp; · &nbsp; [Instagram](https://www.instagram.com/barismsi) &nbsp; · &nbsp; [All repositories](https://github.com/barismsi?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/barismsi) &nbsp; / &nbsp; [Instagram](https://www.instagram.com/barismsi) &nbsp; / &nbsp; [Repositories](https://github.com/barismsi?tab=repositories)
